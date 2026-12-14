@@ -1,6 +1,6 @@
 <?php
 
-namespace MasterPuffin\DBStore;
+namespace JBD\DBStore;
 
 enum Constraint {
 	case Cascade;

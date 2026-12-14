@@ -1,6 +1,6 @@
 <?php
 
-namespace MasterPuffin\DBStore;
+namespace JBD\DBStore;
 
 use Exception;
 use InvalidArgumentException;
@@ -477,7 +477,7 @@ class DBStore {
 					break;
 				case 'object':
 				case 'array':
-					// Marked as serialized: SQL::iud() encodes every plain string (masterpuffin/sql >= 2.0)
+					// Marked as serialized: SQL::iud() encodes every plain string (jbd/sql >= 2.0)
 					$params[] = SQL::serialized($value);
 					$types .= 's';
 					break;

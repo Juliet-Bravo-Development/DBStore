@@ -1,12 +1,12 @@
 {
-  "name": "masterpuffin/dbstore",
+  "name": "jbd/dbstore",
   "description": "DBStore",
-  "version": "5.0.1",
+  "version": "6.0.0",
   "type": "library",
   "license": "MIT",
   "autoload": {
     "psr-4": {
-      "MasterPuffin\\DBStore\\": "src/"
+      "JBD\\DBStore\\": "src/"
     }
   },
   "authors": [
@@ -17,7 +17,7 @@
   ],
   "minimum-stability": "stable",
   "require": {
-    "masterpuffin/sql": "^2.0",
+    "jbd/sql": "^2.0.1",
     "php": ">=8.4",
     "ext-mysqli": "*"
   }

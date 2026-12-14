@@ -1,6 +1,6 @@
 <?php
 
-namespace MasterPuffin\DBStore;
+namespace JBD\DBStore;
 
 use Attribute;
 

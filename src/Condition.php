@@ -8,7 +8,7 @@ declare(strict_types=1);
  * ({@see \App\Models\Helpers\Elements\Datatable\Datatable}) but independent of it.
  */
 
-namespace MasterPuffin\DBStore;
+namespace JBD\DBStore;
 
 use Closure;
 use InvalidArgumentException;
